@@ -1,0 +1,51 @@
+# macOS specific files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear on external disks
+.Spotlight-V100
+.Trashes
+
+# Compiled Python files
+*.pyc
+__pycache__/
+*.pyd
+*.whl
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+*.eggs/
+
+# Unit test / coverage
+.coverage
+.tox/
+.mypy_cache/
+.pytest_cache/
+
+# Editors and IDEs (optional, consider adding to a global gitignore instead)
+# PyCharm
+.idea/  # Uncomment for a project-specific PyCharm ignore, use a global one otherwise
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
